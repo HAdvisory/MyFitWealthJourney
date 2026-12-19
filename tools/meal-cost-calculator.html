@@ -60,7 +60,7 @@
     </nav>
 
     <div class="tool-about" style="margin-bottom:var(--space-8);padding:var(--space-6);background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg)">
-      <h2 style="font-size:var(--font-size-lg);margin-bottom:var(--space-4);color:var(--color-primary-dark)">About This Tool</h2>
+    <p class="pub-section-label" style="margin-bottom:var(--space-4)">About This Tool</p>
       <p style="margin-bottom:var(--space-4);line-height:1.75">The Meal Cost Calculator adds up the pro-rated cost of each ingredient in a homemade meal — accounting for what portion of each package you actually use — and shows you the true cost per serving. It then compares that against a restaurant equivalent so you can see your real savings.</p>
       <p style="margin-bottom:var(--space-4);line-height:1.75"><strong>Who it's for:</strong> Home cooks who want to know whether cooking at home is actually saving money, or anyone building a budget meal plan and tracking cost per serving across their recipe rotation.</p>
       <p style="line-height:1.75"><strong>How to read the results:</strong> Enter the full package cost (e.g., $3.99 for a bag of rice) and how many servings that package makes — the calculator pro-rates the cost to just the portion you used. The "savings vs. eating out" figure uses the comparable cost you enter; change the default $15 to match your actual go-to restaurant price for a more accurate comparison.</p>
@@ -80,7 +80,7 @@
             <label style="display:block;font-size:var(--font-size-sm);font-weight:600;margin-bottom:var(--space-3)">
               Ingredients <span style="color:var(--color-text-muted);font-weight:400">(add one per row)</span>
             </label>
-            <div style="display:grid;grid-template-columns:1fr 90px 80px auto;gap:var(--space-2);font-size:var(--font-size-xs);font-weight:600;color:var(--color-text-muted);padding:0 var(--space-3);margin-bottom:var(--space-2)">
+            <div class="ingredient-columns-heading" style="display:grid;grid-template-columns:1fr 90px 80px auto;gap:var(--space-2);font-size:var(--font-size-xs);font-weight:600;color:var(--color-text-muted);padding:0 var(--space-3);margin-bottom:var(--space-2)">
               <span>Ingredient</span><span>Package cost</span><span>Servings pkg makes</span><span></span>
             </div>
             <div class="ingredient-rows" id="ingredientRows">
@@ -117,7 +117,7 @@
 
         <!-- RESULT -->
         <div id="mealCostResult" class="result-card" aria-live="polite">
-          <div class="result-card-title">💰 Your Meal Cost Breakdown</div>
+          <div class="result-card-title"><span aria-hidden="true">💰</span> Your Meal Cost Breakdown</div>
 
           <div class="result-grid">
             <div class="result-metric">
@@ -154,16 +154,11 @@
       </div>
     </div>
 
-    <div class="ad-slot ad-slot-content" aria-label="Advertisement">
-      <!-- Myfitwealthjourney -->
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-8978658918402683"
-           data-ad-slot="5652001676"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    <div class="tip-box" style="margin-top:var(--space-8)">
+      <strong>What to Read Next</strong>
+      Now that you have a per-serving number, use it. If your meal comes in above $2.50/serving and you want to bring it down, read <a href="../blog/meal-prep-on-a-budget.html">Meal Prep on a Budget</a> for scaling techniques. Browse the <a href="../recipes.html">full recipe collection</a> — every recipe already includes a cost estimate you can compare to yours. If you have not yet planned your weekly grocery run, start with the <a href="grocery-budget-planner.html">Grocery Budget Planner</a> to set category limits first.
     </div>
+
 
     <div style="margin-top:var(--space-10)">
       <h2 class="mb-6">Try These Budget Recipes</h2>
@@ -218,6 +213,12 @@
     </div>
 
   </div>
+
+      <div class="tip-box methodology-callout">
+        <strong>How these numbers are produced</strong>
+        Price, nutrition, recipe, and calculator results use disclosed assumptions. Review the <a href="../methodology.html">publication methodology</a>, including current validation limits and the corrections process.
+      </div>
+
 </section>
 
 <footer class="footer">
@@ -230,18 +231,19 @@
         </a>
         <p>Practical wellness tools, budget recipes, and simple habit guides.</p>
       </div>
-      <nav class="footer-col"><h4>Tools</h4><ul>
+      <nav class="footer-col" aria-label="Footer tools links"><h4>Tools</h4><ul>
         <li><a href="grocery-budget-planner.html">Budget Planner</a></li>
         <li><a href="meal-cost-calculator.html">Meal Cost Calculator</a></li>
         <li><a href="protein-cost-calculator.html">Protein Cost Calculator</a></li>
       </ul></nav>
-      <nav class="footer-col"><h4>Recipes</h4><ul>
+      <nav class="footer-col" aria-label="Footer recipes links"><h4>Recipes</h4><ul>
         <li><a href="../recipes/budget-chicken-rice-bowl.html">Chicken Rice Bowl</a></li>
         <li><a href="../recipes/egg-fried-rice.html">Egg Fried Rice</a></li>
         <li><a href="../recipes/bean-and-rice-bowl.html">Bean & Rice Bowl</a></li>
       </ul></nav>
-      <nav class="footer-col"><h4>Info</h4><ul>
-        <li><a href="../about.html">About</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../privacy.html">Privacy</a></li>
+      <nav class="footer-col" aria-label="Footer info links"><h4>Info</h4><ul>
+        <li><a href="../about.html">About</a></li>
+          <li><a href="../methodology.html">Methodology</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../disclaimer.html">Disclaimer</a></li><li><a href="../privacy.html">Privacy</a></li>
       </ul></nav>
     </div>
     <div class="footer-disclaimer">

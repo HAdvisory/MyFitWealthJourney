@@ -66,6 +66,11 @@
       <span aria-current="page">Recipes</span>
     </nav>
 
+    <div style="max-width:720px;margin-bottom:var(--space-8)">
+      <p style="font-size:var(--font-size-lg);line-height:1.75;color:var(--color-text);margin-bottom:var(--space-3)">A "budget recipe" on this site has to clear three bars: under $2 per serving using average U.S. grocery prices, built from whole ingredients you can find at any standard supermarket, and nutritionally complete on its own — meaning it includes a real protein source, a filling carbohydrate, and vegetables in the same bowl.</p>
+      <p style="line-height:1.75;color:var(--color-text-muted);margin:0">Every recipe below meets all three criteria. Cost estimates are approximations based on typical U.S. retail pricing.</p>
+    </div>
+
     <div class="filter-bar" role="group" aria-label="Filter recipes">
       <button class="filter-btn active">All Recipes</button>
       <button class="filter-btn">High Protein</button>
@@ -81,7 +86,7 @@
         <div class="card-body">
           <div class="recipe-badges">
             <span class="badge badge-green">~$1.80/serving</span>
-            <span class="badge badge-gray">⏱ 35 min</span>
+            <span class="badge badge-gray"><span aria-hidden="true">⏱</span> 35 min</span>
             <span class="badge badge-orange">~32g protein</span>
             <span class="budget-tier-badge tier-smart">Smart</span>
           </div>
@@ -101,7 +106,7 @@
         <div class="card-body">
           <div class="recipe-badges">
             <span class="badge badge-green">~$1.20/serving</span>
-            <span class="badge badge-gray">⏱ 20 min</span>
+            <span class="badge badge-gray"><span aria-hidden="true">⏱</span> 20 min</span>
             <span class="badge badge-orange">~18g protein</span>
             <span class="budget-tier-badge tier-smart">Smart</span>
           </div>
@@ -121,7 +126,7 @@
         <div class="card-body">
           <div class="recipe-badges">
             <span class="badge badge-green">~$0.90/serving</span>
-            <span class="badge badge-gray">⏱ 10 min</span>
+            <span class="badge badge-gray"><span aria-hidden="true">⏱</span> 10 min</span>
             <span class="badge badge-orange">~22g protein</span>
             <span class="budget-tier-badge tier-thrifty">Thrifty</span>
           </div>
@@ -141,7 +146,7 @@
         <div class="card-body">
           <div class="recipe-badges">
             <span class="badge badge-green">~$1.60/serving</span>
-            <span class="badge badge-gray">⏱ 30 min</span>
+            <span class="badge badge-gray"><span aria-hidden="true">⏱</span> 30 min</span>
             <span class="badge badge-orange">~28g protein</span>
             <span class="budget-tier-badge tier-smart">Smart</span>
           </div>
@@ -161,7 +166,7 @@
         <div class="card-body">
           <div class="recipe-badges">
             <span class="badge badge-green">~$1.10/serving</span>
-            <span class="badge badge-gray">⏱ 25 min</span>
+            <span class="badge badge-gray"><span aria-hidden="true">⏱</span> 25 min</span>
             <span class="badge badge-orange">~16g protein</span>
             <span class="budget-tier-badge tier-smart">Smart</span>
           </div>
@@ -179,16 +184,6 @@
     </div>
 
     <div class="container">
-      <div class="ad-slot ad-slot-content" aria-label="Advertisement">
-        <!-- Myfitwealthjourney -->
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-8978658918402683"
-             data-ad-slot="5652001676"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
     </div>
 
     <div class="cta-banner mt-8">
@@ -208,6 +203,12 @@
     </div>
 
   </div>
+
+      <div class="tip-box methodology-callout">
+        <strong>How these numbers are produced</strong>
+        Price, nutrition, recipe, and calculator results use disclosed assumptions. Review the <a href="methodology.html">publication methodology</a>, including current validation limits and the corrections process.
+      </div>
+
 </section>
 
 <div class="container">
@@ -236,7 +237,7 @@
         </a>
         <p>Practical wellness tools, budget recipes, and simple habit guides.</p>
       </div>
-      <nav class="footer-col">
+      <nav class="footer-col" aria-label="Footer articles links">
         <h4>Articles</h4>
         <ul>
           <li><a href="blog/affordable-healthy-eating.html">Affordable Healthy Eating</a></li>
@@ -245,7 +246,7 @@
           <li><a href="blog/beginner-fitness-habits.html">Beginner Fitness Habits</a></li>
         </ul>
       </nav>
-      <nav class="footer-col">
+      <nav class="footer-col" aria-label="Footer recipes links">
         <h4>Recipes</h4>
         <ul>
           <li><a href="recipes/budget-chicken-rice-bowl.html">Chicken Rice Bowl</a></li>
@@ -254,12 +255,15 @@
           <li><a href="recipes/bean-and-rice-bowl.html">Bean & Rice Bowl</a></li>
         </ul>
       </nav>
-      <nav class="footer-col">
+      <nav class="footer-col" aria-label="Footer tools and info links">
         <h4>Tools</h4>
         <ul>
           <li><a href="tools/grocery-budget-planner.html">Budget Planner</a></li>
           <li><a href="tools/meal-cost-calculator.html">Meal Cost Calculator</a></li>
           <li><a href="tools/protein-cost-calculator.html">Protein Cost Calculator</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="methodology.html">Methodology</a></li>
+          <li><a href="contact.html">Contact</a></li>
           <li><a href="disclaimer.html">Disclaimer</a></li>
           <li><a href="privacy.html">Privacy</a></li>
         </ul>

@@ -43,7 +43,7 @@ function calculateGroceryBudget() {
 
   const perPerson = budget / people;
 
-  // Category allocation percentages by preference
+  // Editorial example allocations by preference. These are planning templates, not dietary recommendations.
   const allocations = {
     balanced: {
       'Proteins (meat, eggs, beans)': 0.30,
@@ -80,7 +80,7 @@ function calculateGroceryBudget() {
   };
 
   const cats = allocations[preference] || allocations['balanced'];
-  const costPerMeal = budget / meals;
+  const costPerMeal = budget / meals; // Simple allocation; does not adjust for snacks, pantry stock, or unequal meal sizes. // Simple allocation; does not adjust for snacks, pantry stock, or unequal meal sizes. // Simple allocation; does not adjust for snacks, pantry stock, or unequal meal sizes.
 
   // Build result HTML
   const resultEl = document.getElementById('groceryBudgetResult');
@@ -125,15 +125,15 @@ function getGroceryTips(budget, people, pref) {
   if (perPerson < 75)
     tips.push('Eggs are one of the most budget-friendly proteins. A dozen eggs provides 72g of protein for around $3–4.');
   if (pref === 'high-protein')
-    tips.push('Chicken thighs are typically 40–60% cheaper than chicken breasts with similar protein content. Consider buying in bulk.');
+    tips.push('Chicken-thigh and breast prices vary by store and format. Compare unit price, bone and skin yield, and the amount you will use.');
   if (pref === 'plant-based')
-    tips.push('Dried lentils and chickpeas cost 3–5x less than canned — cook a big batch and freeze portions.');
+    tips.push('Dried legumes may cost less per cooked serving than canned versions; compare cooked yield, energy use, and preparation time.');
   if (pref === 'budget-max')
     tips.push('Rice, oats, and dried beans bought in 5–10 lb bags can cut your grain and protein costs by half.');
 
-  tips.push('Plan meals before shopping — households that plan waste an estimated 30% less food.');
-  tips.push('Buy produce that's in season: it's cheaper, fresher, and often more nutritious.');
-  tips.push('Frozen vegetables are nutritionally comparable to fresh and usually 20–50% cheaper.');
+  tips.push('Plan meals before shopping so the list reflects what you can realistically cook and use.');
+  tips.push("Buy produce that's in season: it's cheaper, fresher, and often more nutritious.");
+  tips.push('Frozen vegetables can reduce spoilage and may cost less per usable serving; compare the local unit price.');
 
   return tips.slice(0, 5);
 }
@@ -278,7 +278,7 @@ function calculateProteinCost() {
   const proteinPerServ = parseFloat(document.getElementById('proteinPerServing').value);
   const caloriesPerServ = parseFloat(document.getElementById('caloriesPerServing').value) || 0;
 
-  if (!packageCost || !servingsPerPkg || !proteinPerServ) {
+  if (!packageCost || packageCost <= 0 || !servingsPerPkg || servingsPerPkg <= 0 || !proteinPerServ || proteinPerServ <= 0) {
     alert('Please fill in package cost, servings per package, and protein per serving.');
     return;
   }
@@ -340,7 +340,8 @@ function showResult(id) {
   const el = document.getElementById(id);
   if (!el) return;
   el.classList.add('visible');
-  el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  el.scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth', block: 'nearest' });
 }
 
 function hideResult(id) {

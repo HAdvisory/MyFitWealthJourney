@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Complete Guide to Hydration &amp; Electrolytes — MyFitWealthJourney</title>
+  <title>Hydration &amp; Electrolytes Guide — MyFitWealthJourney</title>
   <meta name="description" content="Evidence-based guide to daily hydration, electrolytes, superfoods, and sports nutrition. Includes free water calculator, electrolyte tables, and checklist.">
-  <meta name="keywords" content="daily water intake, electrolytes, best electrolyte foods, superfoods, magnesium foods, potassium foods, hydration, sports hydration, water calculator">
+  <meta name="robots" content="noindex,follow">
   <link rel="canonical" href="https://myfitwealthjourney.com/blog/hydration-electrolytes-guide.html">
   <!-- Open Graph -->
   <meta property="og:title" content="The Complete Guide to Water, Electrolytes &amp; Hydration — MyFitWealthJourney">
@@ -17,9 +17,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The Complete Guide to Water, Electrolytes &amp; Hydration">
   <meta name="twitter:description" content="Evidence-based guide to daily hydration, electrolytes, superfoods, and sports nutrition. Includes free water calculator, electrolyte tables, and checklist.">
-  <!-- CDN -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -28,7 +27,7 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     "headline": "The Complete Guide to Water, Electrolytes & Hydration",
     "description": "Evidence-based guide to daily hydration, electrolytes, superfoods, and sports nutrition.",
     "author": {"@type": "Organization", "name": "MyFitWealthJourney"},
@@ -36,7 +35,8 @@
     "datePublished": "2024-06-01",
     "dateModified": "2026-06-30",
     "about": "hydration, electrolytes, water intake, sports nutrition",
-    "url": "https://myfitwealthjourney.com/blog/hydration-electrolytes-guide.html"
+    "url": "https://myfitwealthjourney.com/blog/hydration-electrolytes-guide.html",
+    "mainEntityOfPage": {"@type": "WebPage", "@id": "https://myfitwealthjourney.com/blog/hydration-electrolytes-guide.html"}
   }
   </script>
   <!-- JSON-LD: BreadcrumbList -->
@@ -166,6 +166,10 @@
     @media (max-width: 991px) {
       .toc-sidebar { display: none; }
     }
+    @media (max-width: 575px) {
+      .badge { max-width: 100%; white-space: normal; text-align: left; }
+      .calc-card .btn { max-width: 100%; white-space: normal; }
+    }
     footer { background: var(--color-primary-dark); color: rgba(255,255,255,0.8); padding: 28px 0; margin-top: 60px; }
     footer a { color: rgba(255,255,255,0.7); text-decoration: none; }
     footer a:hover { color: white; }
@@ -177,34 +181,30 @@
 <a class="skip-link" href="#main-content">Skip to main content</a>
 <div id="reading-progress"></div>
 
-<!-- NAVIGATION -->
-<nav class="navbar navbar-expand-lg sticky-top" style="background:#2D6A4F;padding:12px 0">
+<div class="pub-topbar"><div class="container"><div class="pub-topbar-inner"><div class="pub-topbar-cats"><a href="../healthy-living.html">Healthy Living</a><a href="../recipes.html">Recipes</a><a href="../meal-prep.html">Meal Prep</a><a href="../budget-grocery.html">Budget Grocery</a><a href="../tools.html">Free Tools</a></div><span class="pub-topbar-date">Mind · Body · Money</span></div></div></div>
+<nav class="navbar" role="navigation" aria-label="Main navigation">
   <div class="container">
-    <a class="navbar-brand d-flex align-items-center gap-2 text-white text-decoration-none" href="../index.html">
-      <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="36" height="36" rx="8" fill="#1B4332"/>
-        <path d="M18 7C13.5 7 9.5 11 9.5 15.5C9.5 20 13 23 18 29C23 23 26.5 20 26.5 15.5C26.5 11 22.5 7 18 7Z" fill="#52B788"/>
-        <path d="M18 12V29" stroke="white" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M18 18L14 14" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-        <path d="M18 21L22 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
-      </svg>
-      <div>
-        <div style="font-weight:800;font-size:1rem;line-height:1.1">MyFit<em>Wealth</em>Journey</div>
-        <div style="font-size:0.7rem;opacity:0.8;font-style:normal">Healthy living · Real budgets</div>
+    <div class="navbar-inner">
+      <a href="../index.html" class="navbar-brand">
+        <svg class="brand-logo-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#2D6A4F"/><path d="M18 7C13.5 7 9.5 11 9.5 15.5C9.5 20 13 23 18 29C23 23 26.5 20 26.5 15.5C26.5 11 22.5 7 18 7Z" fill="#52B788"/><path d="M18 12V29" stroke="white" stroke-width="2.2" stroke-linecap="round"/><path d="M18 18L14 14" stroke="white" stroke-width="1.8" stroke-linecap="round"/><path d="M18 21L22 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <div class="brand-text"><span class="brand-name-pub">MyFit<em>Wealth</em>Journey</span><span class="brand-sub-pub">Healthy living · Real budgets</span></div>
+      </a>
+      <div class="navbar-links pub-nav-links">
+        <a href="../index.html">Home</a>
+        <a href="../healthy-living.html" class="active">Healthy Living</a>
+        <a href="../recipes.html">Recipes</a>
+        <a href="../meal-prep.html">Meal Prep</a>
+        <a href="../budget-grocery.html">Budget Grocery</a>
+        <a href="../tools.html">Free Tools</a>
       </div>
-    </a>
-    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-      <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navMenu">
-      <ul class="navbar-nav ms-auto gap-1">
-        <li class="nav-item"><a class="nav-link text-white" href="../index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="../healthy-living.html">Healthy Living</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="../recipes.html">Recipes</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="../budget-grocery.html">Budget Grocery</a></li>
-        <li class="nav-item"><a class="nav-link text-white" href="../tools.html">Free Tools</a></li>
-      </ul>
+      <div class="navbar-cta"><a href="../tools.html" class="btn btn-primary btn-sm">Free Tools</a></div>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
+  </div>
+  <div class="mobile-menu">
+    <a href="../index.html">Home</a><a href="../healthy-living.html">Healthy Living</a><a href="../recipes.html">Recipes</a>
+    <a href="../meal-prep.html">Meal Prep</a><a href="../budget-grocery.html">Budget Grocery</a>
+    <a href="../tools.html">Free Tools</a><a href="../about.html">About</a><a href="../contact.html">Contact</a>
   </div>
 </nav>
 
@@ -328,7 +328,7 @@
       </div>
 
       <!-- Ad: Mid-article placement -->
-      <div style="text-align:center;margin:0 0 2rem;padding:1rem 0;border-top:1px solid var(--color-border);border-bottom:1px solid var(--color-border);min-height:100px;">
+      <div class="ad-slot ad-slot-content" aria-label="Advertisement">
         <ins class="adsbygoogle"
              style="display:block"
              data-ad-client="ca-pub-8978658918402683"
@@ -382,6 +382,14 @@
 
         <h3 class="section-subheading">The "8×8" Myth</h3>
         <p>You've almost certainly heard the advice to "drink 8 glasses of 8 ounces of water per day" (the 8×8 rule). While this is a reasonable approximation for some people, it has no rigorous scientific basis as a universal recommendation. The origin of the "8×8" rule is unclear — some trace it to a 1945 U.S. Food and Nutrition Board recommendation, others to the fact that 64 oz is roughly in the ballpark of women's daily needs from beverages alone. The reality is that fluid needs are deeply individual and change from day to day based on a wide range of factors.</p>
+
+        <div class="alert alert-success d-flex gap-3 align-items-start mt-3" role="note" style="background:var(--color-light-green);border:none;border-left:4px solid var(--color-primary);border-radius:8px;">
+          <i class="bi bi-lightbulb-fill fs-5 flex-shrink-0 mt-1" style="color:var(--color-primary);"></i>
+          <div>
+            <strong style="color:var(--color-primary-dark);">How Much Do You Actually Need?</strong>
+            <p class="mb-0 mt-1" style="font-size:0.92rem;">"Eight glasses a day" is a starting point, not a universal rule. A more accurate personal target: aim for roughly half your body weight in ounces of fluid from beverages daily (a 160-pound person = ~80 oz), add 16–24 oz per hour of exercise, and use urine color as your real-time check. Pale straw yellow = you're doing it right. Anything darker = drink more; almost clear = you can back off.</p>
+          </div>
+        </div>
 
         <h3 class="section-subheading">Key Factors That Increase Your Needs</h3>
         <ul>
@@ -677,110 +685,46 @@
         <h2 class="section-heading"><i class="bi bi-patch-check me-2" style="color:var(--color-primary-light)"></i>6. Hydration Myths vs. Facts</h2>
         <p class="mb-4">The internet is full of hydration advice — some evidence-based, much of it not. Here are eight of the most common myths, corrected with what mainstream nutrition science actually says.</p>
 
-        <div class="accordion" id="mythsAccordion">
+        <div class="faq-list">
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#myth1">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> You must drink exactly 8 glasses of water a day
-              </button>
-            </h2>
-            <div id="myth1" class="accordion-collapse collapse show" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> The "8×8" rule (eight 8-oz glasses = 64 oz/day) has no direct scientific basis. The National Academies' Adequate Intake is 3.7L for men and 2.7L for women — but these include water from all foods and beverages. A 240 lb male athlete training in summer heat may need twice as much as a 110 lb sedentary woman in a cool climate. Water needs are deeply personal. Use the calculator above, monitor your urine color, and adjust to your reality.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> You must drink exactly 8 glasses of water a day<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> The "8×8" rule (eight 8-oz glasses = 64 oz/day) has no direct scientific basis. The National Academies' Adequate Intake is 3.7L for men and 2.7L for women — but these include water from all foods and beverages. A 240 lb male athlete training in summer heat may need twice as much as a 110 lb sedentary woman in a cool climate. Water needs are deeply personal. Use the calculator above, monitor your urine color, and adjust to your reality.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth2">
-                <span class="badge me-2" style="background:#E8A020;color:white;">Partial</span> Thirst means you're already dehydrated
-              </button>
-            </h2>
-            <div id="myth2" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Nuanced Fact:</strong> This is partially true in specific contexts. In healthy young adults doing light activity in temperate conditions, the thirst mechanism is reasonably accurate — feeling thirsty generally corresponds to a 1–2% fluid deficit. However, in older adults (65+), the thirst sensation becomes significantly less reliable and often under-reports true dehydration status. During intense exercise, particularly in the heat, the thirst mechanism can also lag behind actual needs. For general daily life, thirst is a reasonable guide; for endurance exercise and aging populations, scheduled drinking is more reliable.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E8A020;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Partial</span> Thirst means you're already dehydrated<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Nuanced Fact:</strong> This is partially true in specific contexts. In healthy young adults doing light activity in temperate conditions, the thirst mechanism is reasonably accurate — feeling thirsty generally corresponds to a 1–2% fluid deficit. However, in older adults (65+), the thirst sensation becomes significantly less reliable and often under-reports true dehydration status. During intense exercise, particularly in the heat, the thirst mechanism can also lag behind actual needs. For general daily life, thirst is a reasonable guide; for endurance exercise and aging populations, scheduled drinking is more reliable.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth3">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> Coffee dehydrates you
-              </button>
-            </h2>
-            <div id="myth3" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> Coffee is a mild diuretic — meaning it mildly increases urine output due to caffeine. However, the fluid in coffee more than compensates for this diuretic effect at moderate consumption levels. Multiple studies, including research published in PLOS ONE, have found that moderate coffee consumption (3–4 cups/day) contributes net positively to daily fluid intake in regular coffee drinkers who have developed caffeine tolerance. The diuretic effect is also dose-dependent: at very high caffeine intakes (500+ mg/day), the diuretic effect becomes more significant. Bottom line: your morning coffee counts toward your daily fluid intake.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> Coffee dehydrates you<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> Coffee is a mild diuretic — meaning it mildly increases urine output due to caffeine. However, the fluid in coffee more than compensates for this diuretic effect at moderate consumption levels. Multiple studies, including research published in PLOS ONE, have found that moderate coffee consumption (3–4 cups/day) contributes net positively to daily fluid intake in regular coffee drinkers who have developed caffeine tolerance. The diuretic effect is also dose-dependent: at very high caffeine intakes (500+ mg/day), the diuretic effect becomes more significant. Bottom line: your morning coffee counts toward your daily fluid intake.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth4">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> Clear urine is always best
-              </button>
-            </h2>
-            <div id="myth4" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> Consistently clear urine can actually indicate overhydration. When urine is clear, the body is diluting sodium and other electrolytes more than necessary, potentially predisposing you to hyponatremia if you are also drinking large volumes. The optimal urine color for most healthy adults is a pale straw yellow — light enough to indicate good hydration, dark enough to show the kidneys are appropriately concentrating the urine. For endurance athletes, clear urine during a long race combined with high water intake is actually a warning sign for hyponatremia.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> Clear urine is always best<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> Consistently clear urine can actually indicate overhydration. When urine is clear, the body is diluting sodium and other electrolytes more than necessary, potentially predisposing you to hyponatremia if you are also drinking large volumes. The optimal urine color for most healthy adults is a pale straw yellow — light enough to indicate good hydration, dark enough to show the kidneys are appropriately concentrating the urine. For endurance athletes, clear urine during a long race combined with high water intake is actually a warning sign for hyponatremia.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth5">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> Sports drinks are always better than water
-              </button>
-            </h2>
-            <div id="myth5" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> Sports drinks are specifically formulated for scenarios involving prolonged physical exertion — typically exercise lasting 60 minutes or more, especially in hot and humid conditions where sweat losses are significant. For everyday hydration, casual physical activity under an hour, or sedentary individuals, sports drinks add unnecessary sugar and calories without meaningful benefit. Commercial sports drinks typically contain 14–17g of sugar per serving and significant sodium. For most daily hydration needs, plain water or water with a squeeze of lemon and a pinch of salt delivers the same electrolyte benefit at a fraction of the cost and with no added sugar.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> Sports drinks are always better than water<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> Sports drinks are specifically formulated for scenarios involving prolonged physical exertion — typically exercise lasting 60 minutes or more, especially in hot and humid conditions where sweat losses are significant. For everyday hydration, casual physical activity under an hour, or sedentary individuals, sports drinks add unnecessary sugar and calories without meaningful benefit. Commercial sports drinks typically contain 14–17g of sugar per serving and significant sodium. For most daily hydration needs, plain water or water with a squeeze of lemon and a pinch of salt delivers the same electrolyte benefit at a fraction of the cost and with no added sugar.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth6">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> You can't drink too much water
-              </button>
-            </h2>
-            <div id="myth6" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> You absolutely can, and it can be life-threatening. Overhydration — drinking excessive plain water — dilutes blood sodium, causing hyponatremia. The kidneys can only process about 0.8–1 liter of water per hour. Drinking faster than this, particularly during endurance events, can overwhelm the kidneys' ability to excrete excess water, causing serum sodium to fall dangerously. Marathon runners, ultramarathon athletes, and military recruits have died from exercise-associated hyponatremia. Symptoms include nausea, headache, confusion, seizures, and in severe cases, coma. See the dedicated hyponatremia section below for more details.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> You can't drink too much water<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> You absolutely can, and it can be life-threatening. Overhydration — drinking excessive plain water — dilutes blood sodium, causing hyponatremia. The kidneys can only process about 0.8–1 liter of water per hour. Drinking faster than this, particularly during endurance events, can overwhelm the kidneys' ability to excrete excess water, causing serum sodium to fall dangerously. Marathon runners, ultramarathon athletes, and military recruits have died from exercise-associated hyponatremia. Symptoms include nausea, headache, confusion, seizures, and in severe cases, coma. See the dedicated hyponatremia section below for more details.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth7">
-                <span class="badge me-2" style="background:#E8A020;color:white;">Partial</span> Drinking water helps you lose weight
-              </button>
-            </h2>
-            <div id="myth7" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Nuanced Fact:</strong> Water can support weight loss through several legitimate mechanisms — but it is not a magic fat-burning substance. Pre-meal water intake (typically 500ml about 30 minutes before meals) has been shown in randomized controlled trials to modestly reduce caloric intake at meals by increasing gastric volume and satiety signals. Replacing high-calorie beverages (sugary drinks, juices, alcohol) with water reduces overall caloric intake. Water is also required for fat metabolism (lipolysis) at the cellular level, and dehydration can reduce metabolic rate. However, drinking extra water beyond normal needs does not meaningfully "boost metabolism" or "flush fat." The benefit is primarily appetite regulation and displacement of higher-calorie beverages.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E8A020;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Partial</span> Drinking water helps you lose weight<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Nuanced Fact:</strong> Water can support weight loss through several legitimate mechanisms — but it is not a magic fat-burning substance. Pre-meal water intake (typically 500ml about 30 minutes before meals) has been shown in randomized controlled trials to modestly reduce caloric intake at meals by increasing gastric volume and satiety signals. Replacing high-calorie beverages (sugary drinks, juices, alcohol) with water reduces overall caloric intake. Water is also required for fat metabolism (lipolysis) at the cellular level, and dehydration can reduce metabolic rate. However, drinking extra water beyond normal needs does not meaningfully "boost metabolism" or "flush fat." The benefit is primarily appetite regulation and displacement of higher-calorie beverages.</p></div>
           </div>
 
-          <div class="accordion-item border mb-2" style="border-radius:8px;overflow:hidden;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#myth8">
-                <span class="badge me-2" style="background:#E76F51;">Myth</span> Cold water burns more calories
-              </button>
-            </h2>
-            <div id="myth8" class="accordion-collapse collapse" data-bs-parent="#mythsAccordion">
-              <div class="accordion-body">
-                <strong>Fact:</strong> The body does expend a small amount of energy warming cold water to body temperature — approximately 8 calories to warm 500ml of ice-cold water (0°C) to body temperature (37°C). This is physiologically real but nutritionally meaningless. Over an entire day of drinking cold water, the extra caloric expenditure might total 20–30 calories at most — a negligible amount compared to any meaningful caloric adjustment in diet or exercise. The temperature of water you drink has essentially no impact on weight management. Drink whatever temperature is most comfortable and supports your consistent hydration.
-              </div>
-            </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false"><span style="display:inline-block;background:#E76F51;color:#fff;padding:2px 8px;border-radius:4px;font-size:0.75rem;font-weight:700;margin-right:8px;">Myth</span> Cold water burns more calories<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer"><p><strong>Fact:</strong> The body does expend a small amount of energy warming cold water to body temperature — approximately 8 calories to warm 500ml of ice-cold water (0°C) to body temperature (37°C). This is physiologically real but nutritionally meaningless. Over an entire day of drinking cold water, the extra caloric expenditure might total 20–30 calories at most — a negligible amount compared to any meaningful caloric adjustment in diet or exercise. The temperature of water you drink has essentially no impact on weight management. Drink whatever temperature is most comfortable and supports your consistent hydration.</p></div>
           </div>
 
         </div>
@@ -1508,6 +1452,76 @@
 
       <hr class="section-divider">
 
+      <section id="electrolyte-budget-sources">
+        <h2 class="section-heading"><i class="bi bi-piggy-bank me-2" style="color:var(--color-primary-light)"></i>Electrolyte Sources on a Budget</h2>
+        <p>Whole foods deliver electrolytes at a fraction of the cost of powders or bottled sports drinks. The table below shows the cheapest widely-available food sources for the three electrolytes most commonly deficient in typical diets.</p>
+        <div class="table-responsive mb-3">
+          <table class="table superfood-table">
+            <thead>
+              <tr>
+                <th>Electrolyte</th>
+                <th>Budget Food Source</th>
+                <th>Approx. Amount per Serving</th>
+                <th>Approx. Cost per Serving</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="3"><strong>Potassium</strong></td>
+                <td>Russet potato (1 medium, baked)</td>
+                <td>~925 mg</td>
+                <td>~$0.40</td>
+              </tr>
+              <tr>
+                <td>White beans (½ cup, canned)</td>
+                <td>~600 mg</td>
+                <td>~$0.35</td>
+              </tr>
+              <tr>
+                <td>Banana (1 medium)</td>
+                <td>~420 mg</td>
+                <td>~$0.25</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Magnesium</strong></td>
+                <td>Black beans (½ cup, canned)</td>
+                <td>~60 mg</td>
+                <td>~$0.35</td>
+              </tr>
+              <tr>
+                <td>Peanut butter (2 tbsp)</td>
+                <td>~50 mg</td>
+                <td>~$0.15</td>
+              </tr>
+              <tr>
+                <td>Frozen spinach (½ cup, cooked)</td>
+                <td>~78 mg</td>
+                <td>~$0.35</td>
+              </tr>
+              <tr>
+                <td rowspan="3"><strong>Sodium</strong></td>
+                <td>Pinch of table salt (¼ tsp)</td>
+                <td>~575 mg</td>
+                <td>~$0.01</td>
+              </tr>
+              <tr>
+                <td>Canned tuna (3 oz)</td>
+                <td>~320 mg</td>
+                <td>~$1.20</td>
+              </tr>
+              <tr>
+                <td>Broth-based soup (1 cup)</td>
+                <td>~700 mg</td>
+                <td>~$0.80</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="font-size:0.78rem;color:var(--color-text-muted);">Cost estimates are approximations based on average U.S. retail pricing and will vary. Serving values based on standard USDA references.</p>
+        </div>
+      </section>
+
+      <hr class="section-divider">
+
       <!-- SECTION 16: HOMEMADE ELECTROLYTE DRINK -->
       <section id="electrolyte-drink">
         <h2 class="section-heading"><i class="bi bi-cup-straw me-2" style="color:var(--color-primary-light)"></i>16. Homemade Electrolyte Drink Recipe</h2>
@@ -1790,6 +1804,14 @@
       <section id="checklist" class="content-section">
         <h2 class="section-title"><i class="bi bi-check2-square me-2 text-success"></i>Daily Hydration Checklist</h2>
         <p class="lead">Use this checklist to build consistent hydration habits. It saves automatically to your browser — your progress is here when you return tomorrow.</p>
+          <div class="tip-box editorial-scope">
+            <strong>Editorial scope · Reviewed July 25, 2026</strong>
+            <p><strong>Who this is for:</strong> Adults seeking general education about hydration and electrolytes; not individualized treatment.</p>
+            <p><strong>Problem this solves:</strong> Estimate everyday fluid needs, recognize important exceptions, and know when professional guidance is warranted.</p>
+            <p><strong>Evidence standard:</strong> National Academies guidance, peer-reviewed research, and named clinical references; high-risk sections remain general.</p>
+            <p><strong>Review record:</strong> Editorial review July 25, 2026 · Data review July 25, 2026 · No medical or dietitian review claimed. See our <a href="../methodology.html">publication methodology</a>.</p>
+          </div>
+
 
         <div class="card border-0 shadow-sm mb-4" style="border-radius:16px; overflow:hidden;">
           <div class="card-header" style="background:var(--green-primary);color:#fff;">
@@ -1986,7 +2008,7 @@
           <div class="col-md-6">
             <div class="alert" style="border-left:4px solid #e67e22; background:#fff9f0; border-radius:12px;">
               <h6 class="fw-700 mb-2"><i class="bi bi-exclamation-circle text-warning me-2"></i>Mistake #6: Forgetting Climate and Altitude Adjustments</h6>
-              <p class="mb-0 small">Hot and humid climates dramatically increase fluid loss through sweat. High altitude (above 8,000 feet) increases respiration rate, losing more fluid through exhaled air. Travelers to hot climates or high altitudes need to increase intake 20–40% above baseline immediately.</p>
+              <p class="mb-0 small">Hot and humid climates dramatically increase fluid loss through sweat. High altitude (above 8,000 feet) increases respiration rate, losing more fluid through exhaled air. Hot climates and high altitude can change fluid needs, but a fixed percentage is not appropriate for every traveler; adjust gradually using thirst, urine color, activity, and professional guidance when needed.</p>
             </div>
           </div>
           <div class="col-md-6">
@@ -2011,226 +2033,129 @@
         <h2 class="section-title"><i class="bi bi-question-circle me-2 text-success"></i>Frequently Asked Questions</h2>
         <p class="lead">Expert answers to the most common hydration questions.</p>
 
-        <div class="accordion" id="faqAccordion">
+        <div class="faq-list">
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                How much water should I really drink per day?
-              </button>
-            </h2>
-            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>General guidelines (the AI-1 from the National Academies) suggest about <strong>3.7 liters (125 oz) for men</strong> and <strong>2.7 liters (91 oz) for women</strong> of total water daily — but this includes water from all beverages and food. About 20% of water intake typically comes from food.</p>
-                <p>The popular "8 glasses a day" rule is an oversimplification. Your actual need depends on body weight, activity level, climate, pregnancy/breastfeeding status, and health conditions. Use our <a href="#water-calculator">Water Calculator</a> above for a personalized estimate. The best real-time guide is your urine color: pale yellow is ideal.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How much water should I really drink per day?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>General guidelines (the AI-1 from the National Academies) suggest about <strong>3.7 liters (125 oz) for men</strong> and <strong>2.7 liters (91 oz) for women</strong> of total water daily — but this includes water from all beverages and food. About 20% of water intake typically comes from food.</p>
+              <p>The popular "8 glasses a day" rule is an oversimplification. Your actual need depends on body weight, activity level, climate, pregnancy/breastfeeding status, and health conditions. Use our <a href="#water-calculator">Water Calculator</a> above for a personalized estimate. The best real-time guide is your urine color: pale yellow is ideal.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                Does coffee count toward daily water intake?
-              </button>
-            </h2>
-            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p><strong>Yes, for most people who drink it regularly.</strong> Research published in PLOS ONE (2014) found that moderate coffee consumption (3–4 cups daily) in habitual drinkers contributes to fluid balance similarly to water. Caffeine does have a mild diuretic effect at higher doses, but habitual consumers develop tolerance to this effect.</p>
-                <p>The net fluid contribution of moderate coffee intake is positive. However, coffee is not as effective as water for hydration, and very high intake (more than 5–6 cups daily) may create a net fluid deficit. Herbal teas count similarly. Avoid using coffee as your primary hydration source if you don't drink it regularly.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Does coffee count toward daily water intake?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p><strong>Yes, for most people who drink it regularly.</strong> Research published in PLOS ONE (2014) found that moderate coffee consumption (3–4 cups daily) in habitual drinkers contributes to fluid balance similarly to water. Caffeine does have a mild diuretic effect at higher doses, but habitual consumers develop tolerance to this effect.</p>
+              <p>The net fluid contribution of moderate coffee intake is positive. However, coffee is not as effective as water for hydration, and very high intake (more than 5–6 cups daily) may create a net fluid deficit. Herbal teas count similarly.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                What are the signs of dehydration vs. hyponatremia?
-              </button>
-            </h2>
-            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p><strong>Dehydration</strong> (too little fluid relative to electrolytes): dark yellow or amber urine, intense thirst, dry mouth, headache, fatigue, dizziness, reduced urination, and in severe cases confusion and rapid heartbeat.</p>
-                <p><strong>Hyponatremia</strong> (too much fluid diluting sodium): nausea, headache, confusion, swelling (especially in hands and feet), fatigue, and in severe cases seizures and coma. Unlike dehydration, hyponatremia often presents with clear or very pale urine and occurs when someone drinks large volumes of water without adequate sodium replenishment — most commonly during endurance events.</p>
-                <p>Both conditions can be serious. If symptoms are severe, seek emergency medical care immediately.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What are the signs of dehydration vs. hyponatremia?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p><strong>Dehydration</strong> (too little fluid relative to electrolytes): dark yellow or amber urine, intense thirst, dry mouth, headache, fatigue, dizziness, reduced urination, and in severe cases confusion and rapid heartbeat.</p>
+              <p><strong>Hyponatremia</strong> (too much fluid diluting sodium): nausea, headache, confusion, swelling, fatigue, and in severe cases seizures and coma. Unlike dehydration, hyponatremia often presents with clear or very pale urine. Both conditions can be serious — if symptoms are severe, seek emergency medical care immediately.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
-                Is sparkling water as hydrating as still water?
-              </button>
-            </h2>
-            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p><strong>Yes.</strong> Sparkling water (plain carbonated water without additives) is equally hydrating to still water. The carbonation process adds CO₂ which creates carbonic acid, making it slightly more acidic — but this has negligible effects on tooth enamel compared to sodas or juices (which are far more acidic and contain erosive sugars).</p>
-                <p>Some people find carbonated water easier to drink in larger quantities, which can actually improve overall hydration. The key is to choose <em>plain</em> sparkling water without added sodium, flavors, or sweeteners if you want a clean hydration source. Club soda contains added sodium and minerals; seltzer is typically just water and CO₂.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Is sparkling water as hydrating as still water?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p><strong>Yes.</strong> Sparkling water (plain carbonated water without additives) is equally hydrating to still water. The carbonation process adds CO₂ which creates carbonic acid, making it slightly more acidic — but this has negligible effects on tooth enamel compared to sodas or juices.</p>
+              <p>The key is to choose <em>plain</em> sparkling water without added sodium, flavors, or sweeteners. Club soda contains added sodium and minerals; seltzer is typically just water and CO₂.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                When should I use electrolyte drinks vs. plain water?
-              </button>
-            </h2>
-            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p><strong>Use plain water</strong> for: daily hydration, exercise under 60 minutes at moderate intensity, and routine fluid replacement throughout the day. Water is the optimal choice for the vast majority of hydration situations.</p>
-                <p><strong>Consider electrolyte drinks</strong> when: exercising intensely for 60+ minutes (especially with heavy sweating), working in extreme heat, ill with vomiting or diarrhea, at high altitude, or after significant alcohol consumption. Choose low-sugar options with meaningful electrolyte content (not just flavored water) — look for 300–700mg sodium and meaningful potassium per serving.</p>
-                <p>Homemade electrolyte water (water + pinch of salt + splash of citrus + light honey) is cost-effective and effective for most non-elite situations.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">When should I use electrolyte drinks vs. plain water?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p><strong>Use plain water</strong> for: daily hydration, exercise under 60 minutes at moderate intensity, and routine fluid replacement throughout the day. Water is the optimal choice for the vast majority of hydration situations.</p>
+              <p><strong>Consider electrolyte drinks</strong> when: exercising intensely for 60+ minutes, working in extreme heat, ill with vomiting or diarrhea, at high altitude, or after significant alcohol consumption. Look for 300–700mg sodium and meaningful potassium per serving. Homemade electrolyte water (water + pinch of salt + splash of citrus + light honey) is cost-effective for most situations.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
-                Can I get all my electrolytes from food alone?
-              </button>
-            </h2>
-            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p><strong>In most cases, yes</strong> — a varied, balanced diet provides adequate electrolytes for sedentary to moderately active people. Potassium is abundant in fruits, vegetables, and legumes. Magnesium is plentiful in nuts, seeds, and leafy greens. Calcium comes from dairy and many plant foods. Sodium is present throughout processed and minimally processed foods.</p>
-                <p>Exceptions where supplementation may be needed: athletes with very high sweat rates losing significant electrolytes, people on restrictive diets, those with certain medical conditions causing electrolyte loss (IBS, kidney issues, certain medications like diuretics), people who fast frequently, and older adults who may absorb minerals less efficiently.</p>
-                <p>Always consult a healthcare provider before starting electrolyte supplements, particularly for sodium, potassium, and magnesium, which have narrow therapeutic windows.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Can I get all my electrolytes from food alone?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p><strong>In most cases, yes</strong> — a varied, balanced diet provides adequate electrolytes for sedentary to moderately active people. Potassium is abundant in fruits, vegetables, and legumes. Magnesium is plentiful in nuts, seeds, and leafy greens. Calcium comes from dairy and many plant foods.</p>
+              <p>Exceptions where supplementation may be needed: athletes with very high sweat rates, people on restrictive diets, those with certain medical conditions, and older adults. Always consult a healthcare provider before starting electrolyte supplements.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq7">
-                Why do I still feel thirsty after drinking a lot of water?
-              </button>
-            </h2>
-            <div id="faq7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Persistent thirst despite adequate water intake can indicate several things. Most commonly it means you're <strong>losing electrolytes</strong> — particularly sodium — and your body is diluting blood sodium without correcting the underlying balance. Drinking more plain water in this case makes things worse.</p>
-                <p>Other causes of persistent thirst include: high sodium diet causing fluid retention and osmotic thirst, elevated blood sugar (diabetes), certain medications (diuretics, lithium, antihistamines), pregnancy, dry indoor air, or anxiety. If you consistently feel thirsty despite drinking adequate water, consult a healthcare provider to rule out blood sugar regulation issues or other conditions.</p>
-                <p>The solution is often not more water but rather <em>better electrolyte balance</em> — add a small amount of sodium-containing food or drink alongside your water.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Why do I still feel thirsty after drinking a lot of water?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Persistent thirst despite adequate water intake most commonly means you're <strong>losing electrolytes</strong> — particularly sodium — and your body is diluting blood sodium without correcting the underlying balance. Drinking more plain water in this case makes things worse.</p>
+              <p>Other causes include: high sodium diet, elevated blood sugar (diabetes), certain medications, pregnancy, or dry indoor air. The solution is often <em>better electrolyte balance</em> — add a small amount of sodium-containing food or drink alongside your water. Consult a healthcare provider if it's persistent.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq8">
-                How does intermittent fasting affect hydration?
-              </button>
-            </h2>
-            <div id="faq8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Intermittent fasting removes food-sourced water, which typically accounts for 20% of daily fluid intake. During fasting windows, you <strong>must consciously increase beverage intake</strong> to compensate for this lost food water. Many people experience dehydration headaches, fatigue, and brain fog during fasting windows not because of lack of food but because of inadequate fluid replacement.</p>
-                <p>Additionally, fasting can alter sodium and electrolyte handling. Black coffee and plain tea (permitted in most fasting protocols) have mild diuretic effects. Supplement electrolytes during extended fasting windows — unsweetened electrolyte water or a pinch of salt in water can prevent electrolyte depletion without breaking a fast. If you're on a ketogenic diet combined with fasting, electrolyte loss is significantly higher due to reduced glycogen stores and lower insulin-driven sodium retention.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How does intermittent fasting affect hydration?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Intermittent fasting removes food-sourced water, which typically accounts for 20% of daily fluid intake. During fasting windows, you <strong>must consciously increase beverage intake</strong> to compensate. Many people experience dehydration headaches and brain fog during fasting windows simply from inadequate fluid replacement.</p>
+              <p>Supplement electrolytes during extended fasting windows — a pinch of salt in water can prevent electrolyte depletion without breaking a fast. On ketogenic diets combined with fasting, electrolyte loss is significantly higher due to reduced glycogen stores and lower insulin-driven sodium retention.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq9">
-                What's the best way to hydrate before a morning workout?
-              </button>
-            </h2>
-            <div id="faq9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>You wake up already mildly dehydrated from 6–9 hours of respiration and metabolic processes. Before a morning workout, prioritize: drink <strong>16–20 oz of water immediately upon waking</strong>, ideally 30–60 minutes before exercise begins. If training is under 60 minutes, this alone is usually sufficient for most people.</p>
-                <p>For longer or more intense morning sessions: add a pinch of salt and a splash of citrus juice to the pre-workout water. This improves absorption and replaces some electrolytes. Avoid large fluid volumes within 20 minutes of exercise as this can cause discomfort. If your urine is dark yellow first thing in the morning, add an extra 8 oz before beginning your warm-up.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What's the best way to hydrate before a morning workout?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>You wake up already mildly dehydrated from 6–9 hours of respiration and metabolic processes. Before a morning workout: drink <strong>16–20 oz of water immediately upon waking</strong>, ideally 30–60 minutes before exercise begins. For training under 60 minutes, this alone is usually sufficient.</p>
+              <p>For longer or more intense morning sessions: add a pinch of salt and a splash of citrus juice to the pre-workout water. Avoid large fluid volumes within 20 minutes of exercise. If your urine is dark yellow first thing in the morning, add an extra 8 oz before beginning your warm-up.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq10">
-                How does sodium affect water retention and blood pressure?
-              </button>
-            </h2>
-            <div id="faq10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Sodium is osmotically active — it draws water toward it. High sodium intake causes your body to retain more water to maintain proper blood sodium concentration (approximately 135–145 mmol/L). This retained water increases blood volume, which increases pressure against arterial walls — hence elevated blood pressure (hypertension).</p>
-                <p>About <strong>50–60% of people with hypertension are "salt-sensitive"</strong> — meaning their blood pressure responds significantly to sodium intake changes. For salt-sensitive individuals, reducing sodium intake to 1,500mg/day can have effects comparable to blood pressure medication. The American Heart Association recommends no more than 2,300mg sodium daily, with a goal of 1,500mg for most adults. The DASH diet, which simultaneously increases potassium while reducing sodium, is one of the most evidence-supported dietary patterns for blood pressure management.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How does sodium affect water retention and blood pressure?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Sodium is osmotically active — it draws water toward it. High sodium intake causes your body to retain more water, which increases blood volume and pressure against arterial walls — hence elevated blood pressure (hypertension).</p>
+              <p>About <strong>50–60% of people with hypertension are "salt-sensitive."</strong> The American Heart Association recommends no more than 2,300mg sodium daily, with a goal of 1,500mg for most adults. The DASH diet, which increases potassium while reducing sodium, is one of the most evidence-supported dietary patterns for blood pressure management.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq11">
-                Are electrolyte powders and tablets worth it?
-              </button>
-            </h2>
-            <div id="faq11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>It depends on the product and your needs. <strong>High-quality electrolyte products</strong> (like LMNT, Precision Hydration, Nuun) can be valuable for athletes, heavy sweaters, people on keto, or those who struggle to meet electrolyte needs through food. They provide a precise, convenient dose without extra sugar.</p>
-                <p>However, many popular electrolyte products are <strong>primarily sugar with token electrolytes</strong> — not significantly different from flavored water. Check labels: a meaningful product should have at least 500–1,000mg sodium, 200+ mg potassium, and some magnesium per serving. Products with electrolytes listed near the bottom of the ingredient list are typically more marketing than medicine.</p>
-                <p>For most generally healthy, moderately active people, food-sourced electrolytes from a balanced diet are sufficient and far more cost-effective. Save supplements for genuine high-output needs.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Are electrolyte powders and tablets worth it?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>It depends on the product and your needs. <strong>High-quality electrolyte products</strong> can be valuable for athletes, heavy sweaters, or people on keto. A meaningful product should have at least 500–1,000mg sodium, 200+ mg potassium, and some magnesium per serving.</p>
+              <p>However, many popular electrolyte products are <strong>primarily sugar with token electrolytes.</strong> For most generally healthy, moderately active people, food-sourced electrolytes from a balanced diet are sufficient and far more cost-effective. Save supplements for genuine high-output needs.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq12">
-                How does hydration affect skin health and appearance?
-              </button>
-            </h2>
-            <div id="faq12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Skin is approximately 64% water and depends on adequate hydration to maintain elasticity (turgor), barrier function, and appearance. Dehydration causes skin to lose plumpness, appear more wrinkled, and lose its characteristic "bounce back" when pinched. The clinical sign of dehydration called "poor skin turgor" is assessed this way.</p>
-                <p>However, the relationship is more nuanced than "drink more water = better skin." <strong>Hydration primarily helps skin from the inside out when you're actually dehydrated.</strong> For someone who is already well-hydrated, drinking more water doesn't dramatically improve skin appearance. Topical moisturizers, sun protection, diet quality (especially omega-3s, vitamins C and E), sleep, and not smoking have stronger evidence for skin health than incremental water intake increases beyond adequate levels.</p>
-                <p>Where hydration clearly helps skin: recovering from dehydration, maintaining barrier function in dry climates, and supporting collagen synthesis (which also requires vitamin C and adequate protein).</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How does hydration affect skin health and appearance?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Skin is approximately 64% water and depends on adequate hydration to maintain elasticity, barrier function, and appearance. Dehydration causes skin to lose plumpness and appear more wrinkled.</p>
+              <p><strong>Hydration primarily helps skin when you're actually dehydrated.</strong> For someone already well-hydrated, drinking more water doesn't dramatically improve skin appearance. Topical moisturizers, sun protection, diet quality (omega-3s, vitamins C and E), and sleep have stronger evidence for skin health than incremental water increases beyond adequate levels.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq13">
-                What happens to hydration needs during pregnancy?
-              </button>
-            </h2>
-            <div id="faq13" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Pregnancy significantly increases fluid needs. Blood volume expands by 40–50% during pregnancy, amniotic fluid must be produced and maintained, the kidneys process higher volumes of fluid, and metabolic rate increases. The National Academies recommend approximately <strong>10 cups (2.4 liters) of total water daily during pregnancy</strong>, up from the standard recommendation.</p>
-                <p>First trimester morning sickness can make adequate hydration challenging. Small, frequent sips are often better tolerated than large amounts. Cold water, ice chips, ginger tea, and peppermint tea (check safety with your provider) may help. Dehydration during pregnancy is associated with increased risk of urinary tract infections, preterm labor, neural tube defects (via folate metabolism), and reduced amniotic fluid. Prenatal vitamins do not substitute for adequate fluid intake.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">What happens to hydration needs during pregnancy?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Pregnancy significantly increases fluid needs. Blood volume expands by 40–50%, amniotic fluid must be produced and maintained, and metabolic rate increases. The National Academies recommend approximately <strong>10 cups (2.4 liters) of total water daily during pregnancy</strong>.</p>
+              <p>First trimester morning sickness can make hydration challenging — small, frequent sips are better tolerated. Dehydration during pregnancy is associated with increased risk of urinary tract infections, preterm labor, and reduced amniotic fluid. Prenatal vitamins do not substitute for adequate fluid intake.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq14">
-                Does drinking more water help with weight loss?
-              </button>
-            </h2>
-            <div id="faq14" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Water can support weight management through several mechanisms: drinking 16 oz before meals has been shown in clinical studies to reduce meal calorie intake by 13–22% in overweight middle-aged and older adults. Water temporarily increases resting metabolic rate by 24–30% for 60–90 minutes (thermogenic effect). Replacing caloric beverages with water directly reduces calorie intake. And water supports fat metabolism — the liver converts stored fat to energy, a process that requires adequate hydration.</p>
-                <p>However, <strong>water is not a weight loss solution on its own</strong>. The effects are real but modest and work best as part of a broader healthy eating pattern. The biggest impact is replacing high-calorie beverages (sodas, juices, alcohol) with water — this alone can create a significant caloric deficit for most people. Don't over-hydrate expecting dramatic results, but do consider water as a tool that supports other healthy habits.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">Does drinking more water help with weight loss?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Water can support weight management: drinking 16 oz before meals has been shown in clinical studies to reduce meal calorie intake by 13–22%. Water temporarily increases resting metabolic rate by 24–30% for 60–90 minutes (thermogenic effect). And water supports fat metabolism, a process that requires adequate hydration.</p>
+              <p>However, <strong>water is not a weight loss solution on its own.</strong> The biggest impact is replacing high-calorie beverages (sodas, juices, alcohol) with water. Don't over-hydrate expecting dramatic results, but do consider water as a tool that supports other healthy habits.</p>
             </div>
           </div>
 
-          <div class="accordion-item border-0 mb-3" style="border-radius:12px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed fw-600" type="button" data-bs-toggle="collapse" data-bs-target="#faq15">
-                How can I tell if my child is properly hydrated?
-              </button>
-            </h2>
-            <div id="faq15" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body">
-                <p>Children are at higher dehydration risk than adults because they have a higher surface-area-to-volume ratio (losing more fluid relative to their size), are less accurate at recognizing and reporting thirst, and rely on adults to provide fluids. Children also have faster metabolic rates and are often physically active during warm weather.</p>
-                <p><strong>Signs of good hydration in children:</strong> urinating every 2–3 hours with pale yellow urine, moist mouth and lips, normal activity energy levels, and good skin turgor. <strong>Signs of dehydration in children:</strong> dark urine or no urination for several hours, dry mouth and lips, tearless crying in infants, unusual fatigue, sunken eyes, and in infants a sunken fontanelle (soft spot).</p>
-                <p>General fluid recommendations for children (from all sources including food): ages 4–8: ~5 cups/day; ages 9–13: ~7–8 cups/day; teens: ~8–11 cups/day. Active children playing outdoors in heat need significantly more. Offer water regularly — don't wait for children to ask.</p>
-              </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">How can I tell if my child is properly hydrated?<span class="faq-icon" aria-hidden="true">+</span></button>
+            <div class="faq-answer">
+              <p>Children are at higher dehydration risk because they have a higher surface-area-to-volume ratio, are less accurate at recognizing thirst, and rely on adults to provide fluids.</p>
+              <p><strong>Signs of good hydration:</strong> urinating every 2–3 hours with pale yellow urine, moist mouth and lips, and normal activity energy levels. <strong>Signs of dehydration:</strong> dark urine, dry mouth and lips, tearless crying in infants, and unusual fatigue. General fluid recommendations (from all sources): ages 4–8: ~5 cups/day; ages 9–13: ~7–8 cups/day; teens: ~8–11 cups/day. Offer water regularly — don't wait for children to ask.</p>
             </div>
           </div>
 
-        </div><!-- /accordion -->
+        </div>
       </section>
 
       <hr class="section-divider">
@@ -2262,7 +2187,34 @@
       </section>
 
       <!-- NEXT READING -->
-      <div class="next-reading mt-5">
+
+
+          <section class="decision-tools-standard">
+            <h2>Decision guide</h2>
+            <table class="nutrition-table">
+              <thead><tr><th>If this describes you</th><th>Use this approach</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Ordinary daily hydration</strong></td><td>Use thirst, meals, climate, activity, and urine color as context; avoid forcing a fixed target.</td></tr>
+                <tr><td><strong>Long or hot exercise</strong></td><td>Estimate sweat loss and plan fluids without drinking faster than losses.</td></tr>
+                <tr><td><strong>Illness, pregnancy, medication, kidney, or heart concerns</strong></td><td>Use general education only and seek individualized professional guidance.</td></tr>
+              </tbody>
+            </table>
+            <h2>Practical checklist</h2>
+            <ul>
+              <li>Define the specific decision you need to make this week.</li>
+              <li>Replace published examples with your own prices, labels, schedule, health context, and preferences.</li>
+              <li>Choose the smallest change you can repeat and record what happened.</li>
+              <li>Recheck the result before scaling the change to a full week or household.</li>
+              <li>Use the related calculator or resource on this page when arithmetic or comparison is required.</li>
+            </ul>
+          </section>
+
+<section class="final-takeaway">
+            <h2>Final takeaway</h2>
+            <p>Use this page as a decision framework, then replace every example price, serving, or target with information from your own labels, receipts, schedule, and needs. The most useful result is one you can verify and repeat.</p>
+          </section>
+
+<div class="next-reading mt-5">
         <strong>Keep Reading</strong>
         <ul>
           <li><a href="affordable-healthy-eating.html">How to Eat Healthier on a Budget</a></li>
@@ -2276,72 +2228,51 @@
   </div><!-- /row -->
 </div><!-- /container -->
 
-<!-- FOOTER -->
-<footer class="py-5 mt-5" style="background:#1B4332; color:#a8d5b5;">
+<footer class="footer">
   <div class="container">
-    <div class="row g-4 mb-4">
-      <div class="col-lg-3 col-md-6">
-        <div class="d-flex align-items-center gap-2 mb-3">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px;" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#2D6A4F"/><path d="M18 7C13.5 7 9.5 11 9.5 15.5C9.5 20 13 23 18 29C23 23 26.5 20 26.5 15.5C26.5 11 22.5 7 18 7Z" fill="#52B788"/><path d="M18 12V29" stroke="white" stroke-width="2.2" stroke-linecap="round"/><path d="M18 18L14 14" stroke="white" stroke-width="1.8" stroke-linecap="round"/><path d="M18 21L22 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <div>
-            <div class="fw-700" style="color:#fff; font-size:1rem;">MyFit<em>Wealth</em>Journey</div>
-            <div style="font-size:0.75rem;">Healthy living · Real budgets</div>
-          </div>
-        </div>
-        <p style="font-size:0.85rem;">Practical wellness tools, budget recipes, and evidence-based habit guides.</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="navbar-brand" style="margin-bottom:var(--space-4);display:inline-flex">
+          <svg class="brand-logo-svg" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="36" height="36" rx="8" fill="#52B788"/><path d="M18 7C13.5 7 9.5 11 9.5 15.5C9.5 20 13 23 18 29C23 23 26.5 20 26.5 15.5C26.5 11 22.5 7 18 7Z" fill="#D8F3DC"/><path d="M18 12V29" stroke="white" stroke-width="2.2" stroke-linecap="round"/><path d="M18 18L14 14" stroke="white" stroke-width="1.8" stroke-linecap="round"/><path d="M18 21L22 17" stroke="white" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <div class="brand-text"><span class="brand-name">MyFitWealthJourney</span><span class="brand-sub">Mind · Body · Money</span></div>
+        </a>
+        <p>Practical wellness guides, budget recipes, and free planning tools for everyday healthy living.</p>
       </div>
-      <div class="col-lg-2 col-md-6">
-        <h6 class="fw-700 mb-3" style="color:#fff;">Articles</h6>
-        <ul class="list-unstyled" style="font-size:0.85rem;">
-          <li class="mb-2"><a href="affordable-healthy-eating.html" style="color:#a8d5b5; text-decoration:none;">Affordable Healthy Eating</a></li>
-          <li class="mb-2"><a href="meal-prep-on-a-budget.html" style="color:#a8d5b5; text-decoration:none;">Meal Prep on a Budget</a></li>
-          <li class="mb-2"><a href="grocery-savings-for-beginners.html" style="color:#a8d5b5; text-decoration:none;">Grocery Savings Tips</a></li>
-          <li class="mb-2"><a href="beginner-fitness-habits.html" style="color:#a8d5b5; text-decoration:none;">Beginner Fitness Habits</a></li>
+      <nav class="footer-col" aria-label="Footer articles links">
+        <h4>Articles</h4>
+        <ul>
+          <li><a href="affordable-healthy-eating.html">Affordable Healthy Eating</a></li>
+          <li><a href="meal-prep-on-a-budget.html">Meal Prep on a Budget</a></li>
+          <li><a href="grocery-savings-for-beginners.html">Grocery Savings Tips</a></li>
+          <li><a href="budget-protein-guide.html">Budget Protein Guide</a></li>
         </ul>
-      </div>
-      <div class="col-lg-2 col-md-6">
-        <h6 class="fw-700 mb-3" style="color:#fff;">Recipes</h6>
-        <ul class="list-unstyled" style="font-size:0.85rem;">
-          <li class="mb-2"><a href="../recipes/budget-chicken-rice-bowl.html" style="color:#a8d5b5; text-decoration:none;">Chicken Rice Bowl</a></li>
-          <li class="mb-2"><a href="../recipes/egg-fried-rice.html" style="color:#a8d5b5; text-decoration:none;">Egg Fried Rice</a></li>
-          <li class="mb-2"><a href="../recipes/protein-oatmeal.html" style="color:#a8d5b5; text-decoration:none;">Protein Oatmeal</a></li>
-          <li class="mb-2"><a href="../recipes/bean-and-rice-bowl.html" style="color:#a8d5b5; text-decoration:none;">Bean &amp; Rice Bowl</a></li>
+      </nav>
+      <nav class="footer-col" aria-label="Footer tools links">
+        <h4>Free Tools</h4>
+        <ul>
+          <li><a href="../tools/grocery-budget-planner.html">Budget Planner</a></li>
+          <li><a href="../tools/meal-cost-calculator.html">Meal Cost Calculator</a></li>
+          <li><a href="../tools/protein-cost-calculator.html">Protein Cost Calculator</a></li>
         </ul>
-      </div>
-      <div class="col-lg-2 col-md-6">
-        <h6 class="fw-700 mb-3" style="color:#fff;">Free Tools</h6>
-        <ul class="list-unstyled" style="font-size:0.85rem;">
-          <li class="mb-2"><a href="../tools/grocery-budget-planner.html" style="color:#a8d5b5; text-decoration:none;">Grocery Budget Planner</a></li>
-          <li class="mb-2"><a href="../tools/meal-cost-calculator.html" style="color:#a8d5b5; text-decoration:none;">Meal Cost Calculator</a></li>
-          <li class="mb-2"><a href="../tools/protein-cost-calculator.html" style="color:#a8d5b5; text-decoration:none;">Protein Cost Calculator</a></li>
+      </nav>
+      <nav class="footer-col" aria-label="Footer info links">
+        <h4>Info</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../methodology.html">Methodology</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="../disclaimer.html">Disclaimer</a></li>
+          <li><a href="../privacy.html">Privacy Policy</a></li>
         </ul>
-      </div>
-      <div class="col-lg-3 col-md-6">
-        <h6 class="fw-700 mb-3" style="color:#fff;">Info</h6>
-        <ul class="list-unstyled" style="font-size:0.85rem;">
-          <li class="mb-2"><a href="../about.html" style="color:#a8d5b5; text-decoration:none;">About</a></li>
-          <li class="mb-2"><a href="../contact.html" style="color:#a8d5b5; text-decoration:none;">Contact</a></li>
-          <li class="mb-2"><a href="../disclaimer.html" style="color:#a8d5b5; text-decoration:none;">Disclaimer</a></li>
-          <li class="mb-2"><a href="../privacy.html" style="color:#a8d5b5; text-decoration:none;">Privacy Policy</a></li>
-        </ul>
-        <div class="mt-3 p-3 rounded-3" style="background:rgba(255,255,255,0.05); font-size:0.78rem;">
-          <i class="bi bi-shield-exclamation me-1"></i>Content is for educational purposes only. Not medical advice.
-        </div>
-      </div>
+      </nav>
     </div>
-    <hr style="border-color:rgba(255,255,255,0.15);">
-    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3" style="font-size:0.82rem;">
-      <p class="mb-0">&copy; 2024 MyFitWealthJourney.com &mdash; General wellness information only.</p>
-      <div class="d-flex gap-3">
-        <a href="../privacy.html" style="color:#a8d5b5; text-decoration:none;">Privacy</a>
-        <a href="../disclaimer.html" style="color:#a8d5b5; text-decoration:none;">Disclaimer</a>
-        <a href="../about.html" style="color:#a8d5b5; text-decoration:none;">About</a>
-      </div>
+    <div class="footer-disclaimer">General wellness information only. Not medical advice. Consult a qualified healthcare provider before making changes to your diet or fluid intake.</div>
+    <div class="footer-bottom">
+      <p>© 2026 MyFitWealthJourney.com — General wellness information only.</p>
+      <div style="display:flex;gap:var(--space-4)"><a href="../privacy.html">Privacy</a><a href="../disclaimer.html">Disclaimer</a></div>
     </div>
   </div>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 // Reading progress bar
 window.addEventListener('scroll', function() {
@@ -2647,5 +2578,6 @@ document.addEventListener('DOMContentLoaded', function() {
   </div>
 </div>
 
+<script src="../assets/js/main.js"></script>
 </body>
 </html>

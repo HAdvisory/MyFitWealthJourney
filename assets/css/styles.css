@@ -328,7 +328,7 @@ a:focus-visible {
   display: none;
   gap: var(--space-1);
 }
-@media (min-width: 768px) { .navbar-links { display: flex; } }
+@media (min-width: 900px) { .navbar-links { display: flex; } }
 
 .navbar-links a {
   padding: var(--space-2) var(--space-3);
@@ -345,7 +345,7 @@ a:focus-visible {
 }
 
 .navbar-cta { display: none; }
-@media (min-width: 768px) { .navbar-cta { display: flex; } }
+@media (min-width: 900px) { .navbar-cta { display: flex; } }
 
 .hamburger {
   display: flex;
@@ -366,7 +366,7 @@ a:focus-visible {
   outline-offset: 2px;
   background: var(--color-light-green);
 }
-@media (min-width: 768px) { .hamburger { display: none; } }
+@media (min-width: 900px) { .hamburger { display: none; } }
 
 .hamburger span {
   display: block;
@@ -616,6 +616,7 @@ a:focus-visible {
 }
 .tool-card h3 { font-size: var(--font-size-lg); margin-bottom: 0; }
 .tool-card p  { color: var(--color-text-muted); font-size: var(--font-size-sm); margin: 0; }
+.tool-card .btn { white-space: normal; text-align: center; }
 
 /* --- Feature Strip / Callout Bar --- */
 .feature-strip {
@@ -1088,6 +1089,15 @@ select.form-control {
   line-height: 1;
 }
 .remove-row:hover { background: #FEE2E2; }
+
+@media (max-width: 600px) {
+  .ingredient-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .ingredient-row .ing-name { grid-column: 1 / -1; }
+  .ingredient-row .ing-cost,
+  .ingredient-row .ing-servings { width: 100% !important; min-width: 0; }
+  .ingredient-row .remove-row { grid-column: 1 / -1; justify-self: end; }
+  .ingredient-columns-heading { display: none !important; }
+}
 
 /* Educational note */
 .edu-note {
@@ -1701,8 +1711,8 @@ select.form-control {
 }
 
 /* --- Ad Slots ---
-   min-height reserves space before the ad loads to prevent layout shift (CLS).
-   Mobile uses 100px (banner format); tablet+ uses 280px (leaderboard/medium-rectangle). */
+   Reserve modest space while AdSense loads. main.js collapses a slot only after
+   AdSense explicitly reports data-ad-status="unfilled". */
 .ad-slot {
   display: block;
   width: 100%;
@@ -1712,10 +1722,17 @@ select.form-control {
   text-align: center;
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
-  overflow: hidden;
 }
+@media (max-width: 767px) { .featured-article-image { min-height: 0; } }
 @media (min-width: 768px) {
-  .ad-slot { min-height: 280px; }
+  .ad-slot { min-height: 180px; }
+}
+.ad-slot.is-empty {
+  display: none;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 .ad-slot::before {
   content: "Advertisement";
@@ -1945,6 +1962,15 @@ select.form-control {
   min-width: 72px;
   max-width: 96px;
   flex: 1 1 72px;
+}
+
+@media (max-width: 480px) {
+  .btn { max-width: 100%; white-space: normal; text-align: center; }
+}
+
+.homepage-tools-grid { grid-template-columns: 1fr; }
+@media (min-width: 640px) {
+  .homepage-tools-grid { grid-template-columns: 1fr 1fr; }
 }
 .highlight-icon {
   width: 68px;
@@ -2374,3 +2400,42 @@ select.form-control {
 
 /* mt-6 utility */
 .mt-6 { margin-top: var(--space-6); }
+
+/* ===== ACCESSIBILITY: MOTION & FOCUS ===== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--color-primary, #2D6A4F);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 0;
+  background: var(--color-primary, #2D6A4F);
+  color: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 600;
+  z-index: 10000;
+  border-radius: 0 0 4px 4px;
+  transition: top 0.15s;
+}
+.skip-link:focus {
+  top: 0;
+}
